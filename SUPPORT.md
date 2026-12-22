@@ -24,13 +24,16 @@ can scroll back through.
 
 **Does my data sync across devices?**
 Yes — everything syncs across iPhone, iPad, Apple Watch, Mac, and Apple TV through *your
-own* iCloud. Make sure each device is signed into the same Apple Account. Changes normally
-appear on the other devices within about a minute.
+own* iCloud. Sign your own devices into the same Apple Account. Family members with their own
+Apple Accounts can join your family too (see the next question). Changes normally appear on
+the other devices within about a minute.
 
 **Can two parents on different Apple Accounts share one family?**
-Not yet. Today a family lives in one Apple Account's private iCloud, so the way to share
-it is to use the same Apple Account on the devices that need it. Sharing a family between
-two separate Apple Accounts is in progress.
+Yes. The parent who created the family opens Settings → Family Sharing → Invite a Grown-Up.
+The other parent installs Merit, taps **Join a Family**, then **Show My Code**, and you scan
+each other's codes. Not together? Send an invite link instead. You both see the same kids,
+chores and points, and either of you can approve chores. A kid with their own Apple Account can
+join from their own iPhone or iPad the same way, with **Set up [name]'s device**.
 
 **What can a kid do, and what can't they?**
 Kids can see their own pages and tick off and submit their own work. Parent-only actions —
@@ -39,14 +42,16 @@ chore and reward libraries — are not offered while a kid is in their own secti
 Lock is on, leaving Kid Mode asks for Face ID or your passcode.
 
 **Where is my data stored? Is it private?**
-Everything stays on your device and in your private iCloud. There's no account, no server,
+Everything stays on your device and in your private iCloud. If you invite someone to your
+family, Apple's iCloud sharing lets them see it too. There's no account, no server,
 no ads, and no tracking — the developer never sees your family's data. See the
 [Privacy Policy](PRIVACY.html) for details.
 
 **What's the Apple TV app for?**
 It's a gather-round-and-look-at-it screen: each kid with their points and streak, Family
-Missions, Today, the leaderboard, rewards and family pages. You still add kids, chores and
-rewards on iPhone, iPad or Mac — they turn up on the TV.
+Missions, Today, the leaderboard, rewards and family pages. Kids can hand in chores and cash in
+rewards with the remote, and a grown-up can approve chores with a PIN. You still add kids,
+chores and rewards on iPhone, iPad or Mac — they turn up on the TV.
 
 **Chore points don't match between the library and a chore I already added — why?**
 Adding a chore copies the catalog's values at that moment, so chores already in your family
@@ -55,8 +60,9 @@ the Chore Library pencil, "Edit Chore" on the Assign page, or by swiping it in y
 packs. All four open the same editor.
 
 **How do I back up?**
-Settings → Backup & Restore exports everything to a file you keep. Restoring offers a
-gap-fill merge by default, which is the safe option. Photos are not included in the export
+Settings → Backup & Restore (part of Merit+) saves your kids, chores, points, rewards, savings,
+allowance and habits to a file you keep. Restoring only fills in what's missing, so it never
+overwrites newer data. Photos, messages, journals and recurring chore schedules are not in the
 file.
 
 ---
