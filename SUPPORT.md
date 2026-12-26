@@ -68,6 +68,10 @@ file. Anyone who opens the file can read it, so keep it somewhere private.
 This needs Merit 2027.01.17 or later on the iPhone, iPad or Mac you back up from. Earlier versions
 save only kids, chores, points, rewards, savings, allowance, habits and behaviors.
 
+From Merit 2027.01.18, backups are also saved to the Merit Backup folder in your iCloud Drive, which
+you can open in the Files app or in Finder. Every device signed in to your Apple Account can open
+them. To stop saving there, turn off Save to iCloud Drive in Settings → Backup & Restore.
+
 ---
 
 © 2026 Eric Rogers Technology · [Privacy Policy](PRIVACY.html)

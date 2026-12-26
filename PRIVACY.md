@@ -1,6 +1,6 @@
 # Merit — Privacy Policy
 
-**Last updated: July 21, 2026**
+**Last updated: December 26, 2026**
 
 Merit is an independent family chores and rewards app. This policy explains what the
 app does and does not do with your information. The short version: **Merit has no
@@ -52,7 +52,8 @@ COPPA — the data stays in the parent's own iCloud account throughout.
 
 ## Photos
 
-Chore photo proof and family albums use photos **you choose**. Photos are picked
+Chore photo proof and family albums use photos **you take or choose**. Photo proof can be
+taken with the camera inside Merit, if you allow camera access. Other photos are picked
 through Apple's system photo picker, which hands the app only the images you select —
 Merit does not request access to your photo library and cannot browse it.
 
@@ -89,8 +90,10 @@ only Apple's standard sales reports and **never** sees your payment details.
 ## Backup and export
 
 Merit can export your family's data to a file that you control, and restore from one.
-Those files are created on your device and go wherever you choose to put them — the
-developer never receives them. A snapshot is taken automatically before any restore.
+Those files are created on your device. From version 2027.01.18, copies of your exports and
+automatic backups are also saved to the Merit Backup folder in your own iCloud Drive,
+unless you turn off Save to iCloud Drive. Beyond that, they go wherever you choose to put
+them. The developer never receives them. A snapshot is taken automatically before any restore.
 
 ## Changes to this policy
 
