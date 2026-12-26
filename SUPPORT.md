@@ -60,10 +60,13 @@ the Chore Library pencil, "Edit Chore" on the Assign page, or by swiping it in y
 packs. All four open the same editor.
 
 **How do I back up?**
-Settings → Backup & Restore (part of Merit+) saves your kids, chores, points, rewards, savings,
-allowance and habits to a file you keep. Restoring only fills in what's missing, so it never
-overwrites newer data. Photos, messages, journals and recurring chore schedules are not in the
-file.
+Settings → Backup & Restore (part of Merit+) saves your family's data to a file you keep: kids,
+chores and their schedules, points, rewards, habits, behaviors, messages, journals and more.
+Restoring only fills in what's missing, so it never overwrites newer data. Photos are not in the
+file. Anyone who opens the file can read it, so keep it somewhere private.
+
+This needs Merit 2027.01.17 or later on the iPhone, iPad or Mac you back up from. Earlier versions
+save only kids, chores, points, rewards, savings, allowance, habits and behaviors.
 
 ---
 
