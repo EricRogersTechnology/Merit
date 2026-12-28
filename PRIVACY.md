@@ -1,6 +1,6 @@
 # Merit — Privacy Policy
 
-**Last updated: December 26, 2026**
+**Last updated: December 28, 2026**
 
 Merit is an independent family chores and rewards app. This policy explains what the
 app does and does not do with your information. The short version: **Merit has no
