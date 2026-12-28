@@ -90,7 +90,8 @@ only Apple's standard sales reports and **never** sees your payment details.
 ## Backup and export
 
 Merit can export your family's data to a file that you control, and restore from one.
-Those files are created on your device. From version 2027.01.18, copies of your exports and
+Those files are created on your device. From version 2027.01.18
+on iPhone and iPad, and 2027.02.01 on Mac, copies of your exports and
 automatic backups are also saved to the Merit Backup folder in your own iCloud Drive,
 unless you turn off Save to iCloud Drive. Beyond that, they go wherever you choose to put
 them. The developer never receives them. A snapshot is taken automatically before any restore.
