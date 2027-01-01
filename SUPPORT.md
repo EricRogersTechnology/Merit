@@ -74,4 +74,4 @@ them. To stop saving there, turn off Save to iCloud Drive in Settings → Backup
 
 ---
 
-© 2026 Eric Rogers Technology · [Privacy Policy](PRIVACY.html)
+© 2027 Eric Rogers Technology · [Privacy Policy](PRIVACY.html)
